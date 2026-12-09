@@ -26,7 +26,7 @@ javy-codegen = { path = "../codegen/", features = ["plugin_internal"] }
 [dev-dependencies]
 criterion = "0.6"
 num-format = "0.4.4"
-wasmparser = "0.230.0"
+wasmparser = "0.232.0"
 javy-runner = { path = "../runner/" }
 javy-test-macros = { path = "../test-macros/" }
 
