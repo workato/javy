@@ -1648,7 +1648,7 @@ dependencies = [
  "rmp-serde",
  "rquickjs",
  "rquickjs-core",
- "rquickjs-sys",
+ "rquickjs-sys 0.15.0",
  "serde",
  "serde-transcode",
  "serde_json",
@@ -2454,7 +2454,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0b61d5ef0cf929f69b30c106b70cafbf8c9b00435da7b13c004e61db639ae7cc"
 dependencies = [
  "relative-path",
- "rquickjs-sys",
+ "rquickjs-sys 0.6.2",
 ]
 
 [[package]]
@@ -2477,11 +2477,20 @@ dependencies = [
 
 [[package]]
 name = "rquickjs-sys"
-version = "0.6.1"
+version = "0.6.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "22a6df95dbd61eacfa2fb7571c9d0a6d2acb168135f6261ddd53d0347fd65441"
+checksum = "bf6f2288d8e7fbb5130f62cf720451641e99d55f6fde9db86aa2914ecb553fd2"
 dependencies = [
  "bindgen",
+ "cc",
+]
+
+[[package]]
+name = "rquickjs-sys"
+version = "0.15.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a0204d8d85764c3e52c58764a91cfcd962d4f3eeb7cba6f37f570e86d4c3a940"
+dependencies = [
  "cc",
 ]
 
