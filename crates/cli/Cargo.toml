@@ -24,7 +24,7 @@ serde_json = { workspace = true }
 javy-codegen = { path = "../codegen/", features = ["plugin_internal"] }
 
 [dev-dependencies]
-criterion = "0.6"
+criterion = "0.8"
 num-format = "0.4.4"
 wasmparser = "0.230.0"
 javy-runner = { path = "../runner/" }
