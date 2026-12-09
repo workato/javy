@@ -25,6 +25,6 @@ swc_core = { version = "16.10.0", features = [
   "ecma_parser",
 ] }
 wit-parser = "0.212.0"
-convert_case = "0.8.0"
+convert_case = "0.12.0"
 wasm-opt = "0.116.1"
 tempfile = { workspace = true }
