@@ -19,7 +19,7 @@ edition = "2021"
 license = "Apache-2.0 WITH LLVM-exception"
 
 [workspace.dependencies]
-wizer = "8.0.0"
+wizer = "9.0.0"
 wasmtime = "29"
 wasmtime-wasi = "29"
 wasm-opt = "0.116.1"
